@@ -1,5 +1,5 @@
 {
-  "name": "@nexus-mcp/stdio-http-bridge",
+  "name": "@iflow-mcp/ykq007-stdio-http-bridge",
   "version": "0.1.2",
   "private": false,
   "description": "Thin stdio-to-HTTP bridge for mcp-nexus. Connects stdio-only MCP clients to a remote bridge-server over Streamable HTTP.",
@@ -25,7 +25,7 @@
     "node": ">=18.3.0"
   },
   "bin": {
-    "stdio-http-bridge": "dist/index.js"
+    "iflow-mcp-ykq007-stdio-http-bridge": "dist/index.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
